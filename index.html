@@ -1611,7 +1611,17 @@
                     <p>Revisa tu correo electrónico. Recibirás los próximos pasos en menos de 24 horas. Bienvenido a la
                         familia Legacy.</p>
                 </div>
-                <p class="form-note" style="margin-top:12px;">🔒 Solo 30 cupos fundadores. 12 disponibles.</p>
+                <!-- Spots Counter & Progress Bar -->
+                <div class="spots-bar-wrap" style="margin-top: 20px;">
+                    <div class="spots-row">
+                        <div class="spots-label">Lugares reservados</div>
+                        <div class="spots-count"><span id="spotsNum">--</span>/30</div>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+                    </div>
+                </div>
+                <p class="form-note" style="margin-top:12px;">🔒 Acceso exclusivo para miembros fundadores.</p>
             </div>
         </div>
 
@@ -2040,9 +2050,14 @@
             remaining = Math.floor(Math.random() * 6) + 15;
             sessionStorage.setItem('legacy_spots', remaining);
         }
-        document.getElementById('spotsNum').textContent = remaining;
-        document.getElementById('exitSpotsNum').textContent = remaining;
-        document.getElementById('progressFill').style.width = ((totalSpots - remaining) / totalSpots * 100) + '%';
+        const spotsEl = document.getElementById('spotsNum');
+        if (spotsEl) spotsEl.textContent = totalSpots - remaining;
+
+        const exitSpotsEl = document.getElementById('exitSpotsNum');
+        if (exitSpotsEl) exitSpotsEl.textContent = remaining;
+
+        const progressEl = document.getElementById('progressFill');
+        if (progressEl) progressEl.style.width = ((totalSpots - remaining) / totalSpots * 100) + '%';
 
         // ══════════════════════════════════════════
         // FORM VALIDATION & SUBMIT
