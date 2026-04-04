@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <style>
+    .bubble {
+      fill: none;
+      stroke: #A07828;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .bubble-fill {
+      fill: rgba(201, 168, 76, 0.1);
+    }
+    .typing-dot {
+      fill: #E8C97A;
+      animation: typing 1.5s infinite;
+    }
+    
+    @keyframes typing {
+      0%, 100% { opacity: 0.3; transform: translateY(0); }
+      50% { opacity: 1; transform: translateY(-3px); }
+    }
+    
+
+    .bubble-1 { animation: float 4s ease-in-out infinite; }
+    .bubble-2 { animation: float 4s ease-in-out infinite 2s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+  </style>
+
+  <!-- Burbuja Izquierda (Usuario) -->
+  <g class="bubble-1">
+    <path class="bubble bubble-fill" d="M20 45 C 20 35, 30 25, 45 25 C 60 25, 70 35, 70 45 C 70 55, 60 65, 45 65 C 40 65, 35 63, 30 60 L 20 65 L 23 55 C 21 52, 20 49, 20 45 Z" />
+    <circle class="typing-dot" cx="35" cy="45" r="2.5" style="animation-delay: 0s" />
+    <circle class="typing-dot" cx="45" cy="45" r="2.5" style="animation-delay: 0.2s" />
+    <circle class="typing-dot" cx="55" cy="45" r="2.5" style="animation-delay: 0.4s" />
+  </g>
+
+  <!-- Burbuja Derecha (Avatar AI) - Más pequeña y desplazada -->
+  <g class="bubble-2">
+    <path class="bubble bubble-fill" d="M50 70 C 50 63, 58 55, 70 55 C 82 55, 90 63, 90 70 C 90 77, 82 85, 70 85 C 66 85, 62 83, 58 81 L 50 85 L 52 78 C 51 75, 50 73, 50 70 Z" />
+    <line x1="60" y1="66" x2="80" y2="66" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+    <line x1="60" y1="74" x2="75" y2="74" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+  </g>
+</svg>

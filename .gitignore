@@ -1,0 +1,24 @@
+# Legacy AI - Git Ignore
+# Excluir borradores, documentos internos y basura de desarrollo
+
+# Documentos Estratégicos e Internos
+PLAN_ESTRATEGICO_LEGACIAI.pdf
+estrategia_prelanzamiento_legacy_ai.txt
+guia_estilo_legacy_ai.txt
+main_content.txt
+plan_legaci_ai.md
+
+# Directorios de pruebas y borradores
+PRUEBAS/
+PRUEBA_CLARO.html
+PRUENA_OSCURO.html
+preview_svgs.html
+
+# Archivos de sistema y logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Assets innecesarios en producción (opcional)
+# logo_claro.png
+# logosinfondo.png

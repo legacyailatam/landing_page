@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <style>
+    .line {
+      fill: none;
+      stroke: #E8E2D0;
+      stroke-width: 2;
+      stroke-dasharray: 4 4;
+      animation: dash 5s linear infinite;
+    }
+    .node {
+      fill: #C9A84C;
+      transition: all 0.3s ease;
+    }
+    .node-outer {
+      fill: rgba(201, 168, 76, 0.2);
+    }
+    .pulse-1 { animation: glow 3s ease-in-out infinite; }
+    .pulse-2 { animation: glow 3s ease-in-out infinite 1s; }
+    .pulse-3 { animation: glow 3s ease-in-out infinite 2s; }
+
+    @keyframes glow {
+      0%, 100% { transform: scale(1); opacity: 0.5; }
+      50% { transform: scale(1.8); opacity: 1; }
+    }
+    @keyframes dash {
+      to { stroke-dashoffset: -24; }
+    }
+  </style>
+
+  <!-- Línea de tiempo / Puente curvo -->
+  <path class="line" d="M 20 80 Q 50 60 80 20" />
+
+  <!-- Generación 1 (Pasado/Padres) -->
+  <g transform="translate(20, 80)">
+    <circle class="node-outer pulse-1" cx="0" cy="0" r="6" />
+    <circle class="node" cx="0" cy="0" r="3" />
+  </g>
+
+  <!-- Generación 2 (Presente/Hijos) -->
+  <g transform="translate(47.5, 59)">
+    <circle class="node-outer pulse-2" cx="0" cy="0" r="6" />
+    <circle class="node" cx="0" cy="0" r="4" />
+  </g>
+
+  <!-- Generación 3 (Futuro/Nietos) -->
+  <g transform="translate(80, 20)">
+    <circle class="node-outer pulse-3" cx="0" cy="0" r="8" />
+    <circle class="node" cx="0" cy="0" r="5" />
+    <!-- Destello estrella central -->
+    <path fill="#fff" opacity="0.8" d="M 0 -7 L 1 -2 L 6 0 L 1 2 L 0 7 L -1 2 L -6 0 L -1 -2 Z" />
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+.git
+.gitignore
+.agent
+.claude
+*.pdf
+*.md
+PRUEBAS
+copy
+*.txt
+*.zip
