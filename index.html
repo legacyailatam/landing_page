@@ -583,6 +583,31 @@
             animation: spin 0.6s linear infinite;
         }
 
+        .demo-btn {
+            display: inline-block;
+            width: 100%;
+            padding: 14px;
+            background: transparent;
+            color: var(--gold);
+            border: 1.5px solid var(--gold);
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 700;
+            font-family: 'Inter', sans-serif;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            margin-top: 12px;
+            box-sizing: border-box;
+        }
+
+        .demo-btn:hover {
+            background: rgba(160, 120, 40, 0.05);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(160, 120, 40, 0.1);
+        }
+
         @keyframes spin {
             to {
                 transform: rotate(360deg);
@@ -1604,6 +1629,9 @@
                     <button type="submit" class="submit-btn" id="submitBtn">
                         Asegurar mi cupo con 50% OFF →
                     </button>
+                    <a href="https://demo.legacylatam.online" target="_blank" class="demo-btn">
+                         Probar Demo Interactiva →
+                    </a>
                 </form>
                 <div class="success-message" id="successMessage">
                     <div class="success-icon">✓</div>
@@ -1861,6 +1889,9 @@
                     <h3>3. Santuario familiar</h3>
                     <p>Desde tu App privada, explora sus historias y activa el <strong>Avatar Interactivo</strong> para
                         pedirle un consejo con su misma voz.</p>
+                    <a href="https://demo.legacylatam.online" target="_blank" class="demo-btn" style="margin-top:20px; font-size:13px; padding:10px;">
+                        Ver el Avatar en Acción
+                    </a>
                 </div>
 
                 <!-- Step 4: Security -->
@@ -1935,6 +1966,9 @@
                 <a href="#formCard" class="submit-btn reveal"
                     style="display:inline-block; max-width: 340px; text-decoration:none; margin: 0 auto; box-sizing: border-box; padding: 16px;">Elegir
                     plan sin pagar hoy →</a>
+                <div style="margin-top:16px;">
+                    <a href="https://demo.legacylatam.online" target="_blank" style="color: var(--gold); text-decoration: none; font-size: 14px; font-weight: 600;">¿Dudas? Prueba la experiencia real primero →</a>
+                </div>
             </div>
         </div>
 
@@ -1982,6 +2016,9 @@
             <p>Solo quedan <strong id="exitSpotsNum">18</strong> lugares de los 30 disponibles con el 50% de descuento.
                 No pierdas la oportunidad de proteger su sabiduría para siempre.</p>
             <a href="#formCard" class="popup-cta" id="exitPopupCta">Asegurar mi lugar con 50% OFF →</a>
+            <div style="margin-top: 12px; font-size: 13px;">
+                <a href="https://demo.legacylatam.online" target="_blank" style="color: var(--gold); text-decoration: underline;">O si prefieres, mira la demo en vivo primero</a>
+            </div>
             <button class="popup-dismiss" id="exitPopupDismiss">No, gracias. Quizás después.</button>
         </div>
     </div>
